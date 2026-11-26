@@ -26,7 +26,7 @@ Employee Question:
    The temperatures rules the how predictable or varied model's answers are in. A lower temperature produces a more threshold/ consistent answes, while a higher temperatures allows more refination and variations. Top_p controls the actual ranges of likely tokens and the model considers whenever generating a answers.
 
 
-Scenario B : Rah Document Chunking Strategy
+**Scenario B : Rag Document Chunking Strategy**
 1. why not embed the entire pdf as one vector?
    As a developer i would try to avoid as possible as i can because, the 50-60 handbook entire converting into a single embedding would be different topics, sections and policies. One embedding visually represents the document as whole rather than individual pieces of informations.
 
@@ -38,7 +38,7 @@ Scenario B : Rah Document Chunking Strategy
 
    I would use approx 50-60 words of overlap between the two chunks and allow the retrieval systems to retain it's important connections between sections and improves the chances of retrieving complete meaningful information.
 
-Scenario C: AI Safety & Prompt Injection Awareness
+**Scenario C: AI Safety & Prompt Injection Awareness**
 1. What is this type of attack callled?
    It is called a prompt injection attack as the user is attempts to manipulate the an models into avoiding it's actual original directions, revealing it's sste, prompts, and exposing the confidential company's information.
 2. Two practical guardrails
